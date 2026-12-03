@@ -22,6 +22,7 @@
 |---|---|---|
 | 🖥️ | [ops-cs-study](https://github.com/lim-hyunjung/ops-cs-study) | 서버 운영·CS — 네트워크, 리눅스, 로그·장애 대응, 배포 |
 | 🔬 | [semiconductor-study](https://github.com/lim-hyunjung/semiconductor-study) | 반도체 — 메모리 · 마스크 · 파운드리 |
+| 🤖 | [ai-study](https://github.com/lim-hyunjung/ai-study) | AI — 프롬프트, 개발 활용, 서비스 연동, 실무 활용 사례 |
 
 > 매일 조금씩, `daily/` 폴더에 공부 기록을 쌓고 있어요.
 
