@@ -26,6 +26,16 @@
 
 > 매일 조금씩, `daily/` 폴더에 공부 기록을 쌓고 있어요.
 
+## 💼 Work
+
+| | 레포 | 내용 |
+|---|---|---|
+| 🛡️ | [AEGIS](https://github.com/lim-hyunjung/AEGIS) | 포토마스크 결함 리뷰·판정 웹 시스템 |
+| ⚙️ | [OARS](https://github.com/lim-hyunjung/OARS) | 검사 Recipe 자동 생성 시스템 |
+| 👁️ | [ARGUS](https://github.com/lim-hyunjung/ARGUS) | AI 기반 결함 판정 가이드 |
+
+> 업무 기록이라 비공개 저장소예요.
+
 ## 🌱 Contributions
 
 <img src="https://ghchart.rshah.org/40c463/lim-hyunjung" alt="contribution chart" width="100%"/>
