@@ -28,13 +28,13 @@
 
 ## 💼 Work
 
-| | 레포 | 내용 |
-|---|---|---|
-| 📊 | [MI-TOP](https://github.com/lim-hyunjung/MI-TOP) | 정리 예정 |
-| 🗂️ | [DRS](https://github.com/lim-hyunjung/DRS) | 정리 예정 |
-| 🛡️ | [AEGIS](https://github.com/lim-hyunjung/AEGIS) | 포토마스크 결함 리뷰·판정 웹 시스템 |
-| ⚙️ | [OARS](https://github.com/lim-hyunjung/OARS) | 검사 Recipe 자동 생성 시스템 |
-| 👁️ | [ARGUS](https://github.com/lim-hyunjung/ARGUS) | AI 기반 결함 판정 가이드 |
+| | 레포 | 기간 | 내용 |
+|---|---|---|---|
+| 📊 | [MI-TOP](https://github.com/lim-hyunjung/MI-TOP) | 2022.07 ~ 2023.07 | 반도체 계측·검사 데이터 분석 플랫폼 |
+| 🗂️ | [DRS](https://github.com/lim-hyunjung/DRS) | 2023.08 ~ 2024.12 | 디스플레이 결함 리뷰·판정 시스템 |
+| 🛡️ | [AEGIS](https://github.com/lim-hyunjung/AEGIS) | 2025.01 ~ 진행 중 | 포토마스크 결함 리뷰·판정 웹 시스템 |
+| ⚙️ | [OARS](https://github.com/lim-hyunjung/OARS) | 예정 | 검사 Recipe 자동 생성 시스템 |
+| 👁️ | [ARGUS](https://github.com/lim-hyunjung/ARGUS) | 예정 | AI 기반 결함 판정 가이드 |
 
 > 업무 기록이라 비공개 저장소예요.
 
